@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Editkaro.in — Cuts That Convert</title>
+    <meta
+      name="description"
+      content="Editkaro.in — social media marketing & video editing agency. Short-form, long-form, gaming, football edits, eCommerce ads, documentary, color grading, anime & ad work."
+    />
+
+    <!-- Fonts: Archivo Black (display), Inter (body), JetBrains Mono (timecodes/labels) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+  <div class="preloader-count">
+    <span id="preloaderPercent">00</span><span class="preloader-percent-sign">%</span>
+  </div>
+  <p class="preloader-label">Rendering preview</p>
+  <div class="preloader-bar"><div class="preloader-bar-fill" id="preloaderBarFill"></div></div>
+</div>
+
+    
+    <div class="grain" aria-hidden="true"></div>
+
+    <!-- Custom cursor / playhead follower -->
+    <!-- <div class="playhead" aria-hidden="true"></div> -->
+
+
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a href="#top" class="logo">
+          <span class="logo-mark" aria-hidden="true">▶</span>
+          <span class="logo-text"
+            >Editkaro<span class="logo-dot">.in</span></span
+          >
+        </a>
+
+        <nav class="main-nav" aria-label="Primary">
+          <a href="#work">Work</a>
+          <a href="#process">Process</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#contact" class="btn btn-rec" data-magnetic>
+          <span class="rec-dot" aria-hidden="true"></span>
+          Start a project
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+      <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+      <a href="#work">Work</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-timecode" aria-hidden="true">
+        <span id="heroTimecode">00:00:00:00</span>
+      </div>
+
+      <div class="hero-inner">
+        <p class="eyebrow">
+          <span class="rec-dot" aria-hidden="true"></span> Now editing for
+          brands & creators
+        </p>
+        <h1 class="hero-title">
+          <span class="word-mask"
+            ><span class="word" style="--i: 0">We</span></span
+          >
+          <span class="word-mask"
+            ><span class="word" style="--i: 1">cut</span></span
+          >
+          <span class="word-mask"
+            ><span class="word" style="--i: 2">attention</span></span
+          ><br />
+          <span class="word-mask"
+            ><span class="word" style="--i: 3">spans</span></span
+          >
+          <span class="word-mask"
+            ><span class="word" style="--i: 4">down</span></span
+          >
+          <span class="word-mask"
+            ><span class="word" style="--i: 5">to</span></span
+          >
+          <span class="word-mask"
+            ><span class="word hero-highlight" style="--i: 6">size.</span></span
+          >
+        </h1>
+        <p class="hero-sub">
+          Editkaro.in is a social media & video editing studio. Short-form
+          hooks, long-form storytelling, gaming highlights, football edits,
+          eCommerce ads, documentary pacing, color grades and anime cuts — all
+          built to hold a thumb still.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary" data-magnetic
+            >View the reel</a
+          >
+          <a href="#contact" class="btn btn-ghost" data-magnetic>Book a call</a>
+        </div>
+      </div>
+
+      <!-- Scrubber bar -->
+      <div class="scrubber" aria-hidden="true">
+        <div class="scrubber-track">
+          <div class="scrubber-fill" id="scrubberFill"></div>
+          <div class="scrubber-head" id="scrubberHead"></div>
+        </div>
+        <div class="scrubber-marks">
+          <span>00:00</span><span>02:00</span><span>04:00</span
+          ><span>06:00</span><span>08:00</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Short-Form</span><span>Long-Form</span><span>Gaming</span
+        ><span>Football Edits</span> <span>eCommerce Ads</span
+        ><span>Documentary</span><span>Color Grading</span><span>Anime</span>
+        <span>Short-Form</span><span>Long-Form</span><span>Gaming</span
+        ><span>Football Edits</span> <span>eCommerce Ads</span
+        ><span>Documentary</span><span>Color Grading</span><span>Anime</span>
+      </div>
+    </div>
+
+    <section class="work-section" id="work">
+      <div class="section-head reveal">
+        <p class="section-eyebrow">Selects Reel — 08 Chapters</p>
+        <h2 class="section-title">The Work</h2>
+      </div>
+
+      <div
+        class="chapters reveal"
+        role="tablist"
+        aria-label="Filter work by category"
+      >
+        <button
+          class="chapter active"
+          role="tab"
+          aria-selected="true"
+          data-filter="all"
+        >
+          <span class="chapter-time">00:00</span> All
+        </button>
+        <button
+          class="chapter"
+          role="tab"
+          aria-selected="false"
+          data-filter="shortform"
+        >
+          <span class="chapter-time">00:01</span> Short-Form
+        </button>
+        <button
+          class="chapter"
+          role="tab"
+          aria-selected="false"
+          data-filter="longform"
+        >
+          <span class="chapter-time">00:02</span> Long-Form
+        </button>
+        <button
+          class="chapter"
+          role="tab"
+          aria-selected="false"
+          data-filter="gaming"
+        >
+          <span class="chapter-time">00:03</span> Gaming
+        </button>
+        <button
+          class="chapter"
+          role="tab"
+          aria-selected="false"
+          data-filter="football"
+        >
+          <span class="chapter-time">00:04</span> Football Edits
+        </button>
+        <button
+          class="chapter"
+          role="tab"
+          aria-selected="false"
+          data-filter="ecommerce"
+        >
+          <span class="chapter-time">00:05</span> eCommerce Ads
+        </button>
+        <button
+          class="chapter"
+          role="tab"
+          aria-selected="false"
+          data-filter="documentary"
+        >
+          <span class="chapter-time">00:06</span> Documentary
+        </button>
+        <button
+          class="chapter"
+          role="tab"
+          aria-selected="false"
+          data-filter="colorgrade"
+        >
+          <span class="chapter-time">00:07</span> Color Grading
+        </button>
+        <button
+          class="chapter"
+          role="tab"
+          aria-selected="false"
+          data-filter="anime"
+        >
+          <span class="chapter-time">00:08</span> Anime
+        </button>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+        <article
+          class="video-card"
+          data-category="shortform"
+          data-title="Hook in 3 Seconds"
+          data-duration="00:00:35:11"
+        >
+          <button
+            class="video-thumb"
+            data-video="videos/Short-video.mp4"
+            aria-label="Play: Hook in 3 Seconds"
+          >
+            <span class="thumb-gradient thumb-1" aria-hidden="true"></span>
+            <span class="play-btn" aria-hidden="true">▶</span>
+            <span class="duration-badge">00:35</span>
+          </button>
+          <div class="video-meta">
+            <h3>Hook in 3 Seconds</h3>
+            <p class="video-tag">Short-Form</p>
+          </div>
+        </article>
+
+        <article
+          class="video-card"
+          data-category="longform"
+          data-title="The Long Game"
+          data-duration="00:00:10:00"
+        >
+          <button
+            class="video-thumb"
+            data-video="videos/Generate_a_gaming_video_in_com.mp4"
+            aria-label="Play: The Long Game"
+          >
+            <span class="thumb-gradient thumb-2" aria-hidden="true"></span>
+            <span class="play-btn" aria-hidden="true">▶</span>
+            <span class="duration-badge">00:10</span>
+          </button>
+          <div class="video-meta">
+            <h3>The Long Game</h3>
+            <p class="video-tag">Long-Form</p>
+          </div>
+        </article>
+
+        <article
+          class="video-card"
+          data-category="gaming"
+          data-title="Clutch Compilation"
+          data-duration="00:00:10:00"
+        >
+          <button
+            class="video-thumb"
+            data-video="videos/Generate_a_short_gaming_editin.mp4"
+            aria-label="Play: Clutch Compilation"
+          >
+            <span class="thumb-gradient thumb-3" aria-hidden="true"></span>
+            <span class="play-btn" aria-hidden="true">▶</span>
+            <span class="duration-badge">00:10</span>
+          </button>
+          <div class="video-meta">
+            <h3>Clutch Compilation</h3>
+            <p class="video-tag">Gaming</p>
+          </div>
+        </article>
+
+        <article
+          class="video-card"
+          data-category="football"
+          data-title="90th Minute"
+          data-duration="00:00:24:00"
+        >
+          <button
+            class="video-thumb"
+            data-video="videos/istockphoto-2179303732-640_adpp_is.mp4"
+            aria-label="Play: 90th Minute"
+          >
+            <span class="thumb-gradient thumb-4" aria-hidden="true"></span>
+            <span class="play-btn" aria-hidden="true">▶</span>
+            <span class="duration-badge">24:10</span>
+          </button>
+          <div class="video-meta">
+            <h3>Football Arena</h3>
+            <p class="video-tag">Football Edits</p>
+          </div>
+        </article>
+
+        <article
+          class="video-card"
+          data-category="ecommerce"
+          data-title="Add to Cart"
+          data-duration="00:00:10:00"
+        >
+          <button
+            class="video-thumb"
+            data-video="videos/43304-435970695.mp4"
+            aria-label="Play: Add to Cart"
+          >
+            <span class="thumb-gradient thumb-5" aria-hidden="true"></span>
+            <span class="play-btn" aria-hidden="true">▶</span>
+            <span class="duration-badge">00:10</span>
+          </button>
+          <div class="video-meta">
+            <h3>Add to Cart</h3>
+            <p class="video-tag">eCommerce Ads</p>
+          </div>
+        </article>
+
+        <article
+          class="video-card"
+          data-category="documentary"
+          data-title="Ground Level"
+          data-duration="00:00:41:00"
+        >
+          <button
+            class="video-thumb"
+            data-video="videos/documentary.mp4"
+            aria-label="Play: Ground Level"
+          >
+            <span class="thumb-gradient thumb-6" aria-hidden="true"></span>
+            <span class="play-btn" aria-hidden="true">▶</span>
+            <span class="duration-badge">00:41</span>
+          </button>
+          <div class="video-meta">
+            <h3>Ground Level</h3>
+            <p class="video-tag">Documentary</p>
+          </div>
+        </article>
+
+        <article
+          class="video-card"
+          data-category="colorgrade"
+          data-title="Golden Hour Grade"
+          data-duration="00:00:15:00"
+        >
+          <button
+            class="video-thumb"
+            data-video="videos/color grading.mp4"
+            aria-label="Play: Golden Hour Grade"
+          >
+            <span class="thumb-gradient thumb-7" aria-hidden="true"></span>
+            <span class="play-btn" aria-hidden="true">▶</span>
+            <span class="duration-badge">00:15</span>
+          </button>
+          <div class="video-meta">
+            <h3>Golden Hour Grade</h3>
+            <p class="video-tag">Color Grading</p>
+          </div>
+        </article>
+
+        <article
+          class="video-card"
+          data-category="anime"
+          data-title="Frame by Frame"
+          data-duration="00:00:10:00"
+        >
+          <button
+            class="video-thumb"
+            data-video="videos/285203.mp4"
+            aria-label="Play: Frame by Frame"
+          >
+            <span class="thumb-gradient thumb-8" aria-hidden="true"></span>
+            <span class="play-btn" aria-hidden="true">▶</span>
+            <span class="duration-badge">00:10</span>
+          </button>
+          <div class="video-meta">
+            <h3>Frame by Frame</h3>
+            <p class="video-tag">Anime</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-state" id="emptyState" hidden>
+        No cuts in this chapter yet — check back soon.
+      </p>
+    </section>
+
+    <section class="process-section" id="process">
+      <div class="section-head reveal">
+        <p class="section-eyebrow">Timeline — 3 Tracks</p>
+        <h2 class="section-title">How a Project Runs</h2>
+      </div>
+
+      <div class="tracks">
+        <div class="track reveal">
+          <span class="track-time">00:01</span>
+          <h3>Ingest</h3>
+          <p>
+            Send raw footage, brand assets and references. We map out pacing,
+            hooks and platform specs before a single cut is made.
+          </p>
+        </div>
+        <div class="track reveal">
+          <span class="track-time">00:02</span>
+          <h3>Cut</h3>
+          <p>
+            Edit, grade, sound-design and caption. You get a review link with
+            timestamped comments — no back-and-forth over email.
+          </p>
+        </div>
+        <div class="track reveal">
+          <span class="track-time">00:03</span>
+          <h3>Export</h3>
+          <p>
+            Platform-ready exports — Reels, Shorts, YouTube, ads — delivered on
+            time, formatted for where they're actually going to run.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-inner reveal">
+        <p class="section-eyebrow">Final Cut</p>
+        <h2 class="contact-title">Got footage that<br />needs a story?</h2>
+        <p class="contact-sub">
+          Tell us what you're working on and we'll get back within 24 hours.
+        </p>
+        <a
+          href="mailto:hello@editkaro.in"
+          class="btn btn-primary btn-large"
+          data-magnetic
+          >hello@editkaro.in</a
+        >
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span class="logo-text">Editkaro<span class="logo-dot">.in</span></span>
+        <p>
+          &copy; <span id="year"></span> Editkaro.in — All footage cleared for
+          use.
+        </p>
+        <div class="footer-links">
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+      <div
+        class="lightbox-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="lightboxTitle"
+      >
+        <button
+          class="lightbox-close"
+          id="lightboxClose"
+          aria-label="Close video"
+        >
+          ✕
+        </button>
+        <div class="lightbox-video-wrap">
+          <video id="lightboxVideo" controls playsinline></video>
+        </div>
+        <div class="lightbox-info">
+          <h3 id="lightboxTitle">Title</h3>
+          <span id="lightboxDuration" class="mono">00:00:00:00</span>
+        </div>
+      </div>
+    </div>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
