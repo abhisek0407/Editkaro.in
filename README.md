@@ -79,7 +79,7 @@ This is a static site and deploys anywhere for free:
 
 ## Credits
 
-Built as a mini-project assignment for [VaultofCodes](https://vaultofcodes.com), for the client Editkaro.in.
+Built as a mini-project assignment for [VaultofCodes](https://www.vaultofcodes.in/), for the client Editkaro.in.
 
 ## License
 
